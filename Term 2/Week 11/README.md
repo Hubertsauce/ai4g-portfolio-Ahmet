@@ -1,6 +1,6 @@
 # Term 2 - Week 11
 
-**Dates:**
+**Dates:** 16 – 22 November 2026
 
 ---
 

@@ -1,6 +1,6 @@
 # Term 2 - Week 13
 
-**Dates:**
+**Dates:** 30 November – 6 December 2026
 
 ---
 

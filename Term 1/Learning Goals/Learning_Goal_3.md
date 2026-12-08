@@ -80,7 +80,7 @@ Finding respondents is the hardest part: many organisations do not respond and o
 
 ### Gantt chart
 
-Week 13 starts on Monday 30 November 2026. The chart assumes a Christmas break from 21 December 2026 to 3 January 2027, so Week 16 starts on 4 January 2027. Final deadline: Monday Week 18 (18 January 2027), 23:59.
+Week 13 starts on Monday 30 November 2026. After Week 15 there is a two-week Christmas break (21 December 2026 – 3 January 2027), so Week 16 starts on 4 January 2027. Final deadline: Monday of Week 18 (18 January 2027), 23:59.
 
 ```mermaid
 gantt

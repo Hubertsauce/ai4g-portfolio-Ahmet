@@ -1,6 +1,6 @@
 # Term 2 - Week 12
 
-**Dates:**
+**Dates:** 23 – 29 November 2026
 
 ---
 
