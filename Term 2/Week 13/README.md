@@ -33,8 +33,8 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 
 ## Learning goals
 
-- **Goal 1: LLM security.**
-- **Goal 2: ISO/IEC 42001.**
+- **Goal 1: LLM security.** Not started yet. I start in Week 14 with the OWASP summary and Lakera Gandalf.
+- **Goal 2: ISO/IEC 42001.** Not started yet. I start in Week 14 with finding sources on the standard.
 - **Goal 3: User research.** Interview guide and questionnaire made, 4 respondents reached via the questionnaire, first written response (I1) analysed, interviews being scheduled.
 
 ## What was difficult
@@ -54,4 +54,4 @@ Finding people who are willing and able to be interviewed. Many organisations di
 ### Checklist
 - [x] This week's files are in this folder
 - [x] This README is filled in
-- [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
+- [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward

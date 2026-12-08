@@ -1,94 +1,114 @@
 # Learning Goal 3
 
-**Title:**
-_A short, concrete name for this goal._
+**Title:** User research with call agents (Live Call Guard)
 
 ---
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+By the **end of Week 17** I will have:
+1. an **interview guide** and a **consent form**;
+2. conducted **3 interviews** with call agents, help desk staff or team leads;
+3. analysed the interviews and grouped the answers into themes;
+4. written a **short report** that answers:
+   - How many false alarms will an agent accept?
+   - How fast must a warning arrive?
+   - What should a warning look like?
+
+   The report also lists **at least 5 requirements** for Live Call Guard.
 
 **I will be finished when:**
-_Write the finish line here, in one sentence._
+I have conducted 3 interviews with call agents, help desk staff or team leads and written a short report with at least 5 requirements for Live Call Guard (end of Week 17).
+
+### What will I learn? (measuring point)
+
+| Now (Week 13) | At the end (Week 17) | Evidence |
+|---|---|---|
+| I have only set up interviews for fictional assignments. | I can prepare and conduct a real interview, including consent. | Interview guide, consent form, interview notes |
+| I have never practised asking open, non-leading questions in a real interview. | I can ask open questions and follow up on answers. | First and final version of my guide, reflection in my learning log |
+| I have never analysed real interview data. | I can group interview answers into themes and draw conclusions from them. | Theme board in Miro |
+| I do not know what call agents need from a warning tool. | I can translate interview results into requirements for a product. | Report with at least 5 requirements |
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
+This goal is about gathering the information we need before we build, so that we know which requirements our system must meet. The value for me is developing my interview skills and expanding my professional network in customer service and security. In the security field, interviews usually take place after a pentest or social-engineering test, to find out how employees experienced it and whether they noticed anything. This time I do it the other way around: I interview people before anything is built, so that their experience shapes the solution. This gives me a new perspective on the human side of security, which I can use later when designing awareness programmes or security procedures.
 
 ---
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
+| Week | Steps |
+|---|---|
+| 13 | Learn interview techniques. Start looking for people to interview. |
+| 14 | Write the interview guide and consent form and get feedback from my supervisor. **Milestone: guide approved.** |
+| 15–16 | Conduct the 3 interviews. **Milestone: interviews done.** |
+| 17 | Analyse the interviews, write the report and present the requirements to my group. **Milestone: report delivered.** |
 
-1.
-2.
-3.
-4.
+I ask about real experiences (for example: 'Tell me about a time a system warned you wrongly') instead of asking directly for numbers, so that the answers are more reliable.
 
 ---
 
 ## 4. Who or what do you need?
 
 **People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+Call agents, help desk staff or team leads (respondents); Murat, my group member in the user-research workstream; my supervisor (feedback on the interview guide).
 
 **Tools & software:**
+Microsoft Forms, a recording app, Miro.
 
 **Data & resources:**
+Our interview guide and questionnaire; respondents are coded (I1, I2, …) and no names are stored.
 
 **Possible obstacles, and what I will do about them:**
+Finding respondents is the hardest part: many organisations do not respond and our university service desk could not do an interview. That is why we started recruiting early and also use an anonymous questionnaire. Recordings are stored securely, notes are anonymised, and recordings are deleted after the analysis.
 
 ---
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** Week 13
 
-**Target completion date:**
+**Target completion date:** End of Week 17
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 | Interview guide and consent form ready | End of Week 14 |
+| 2 | 3 interviews conducted | End of Week 16 |
+| 3 | Analysis and report with at least 5 requirements | End of Week 17 |
 
 ### Gantt chart
 
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
+Week 13 starts on Monday 30 November 2026. The chart assumes a Christmas break from 21 December 2026 to 3 January 2027, so Week 16 starts on 4 January 2027. Final deadline: Monday Week 18 (18 January 2027), 23:59.
 
 ```mermaid
 gantt
-    title Learning Goal 3 - Timeline
+    title Learning Goal 3 - User research with call agents (Live Call Guard)
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d %b
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Prepare
+    Interview techniques + find people :t1, 2026-11-30, 5d
+    Interview guide + consent :t2, 2026-12-07, 5d
+    Guide approved :milestone, m3, 2026-12-11, 0d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Interviews
+    Conduct interviews :t4, 2026-12-14, 5d
+    Conduct interviews (continued) :t5, 2027-01-04, 5d
+    Interviews done :milestone, m6, 2027-01-08, 0d
 
-    section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    section Report
+    Analysis + report :t7, 2027-01-11, 5d
+    Report delivered :milestone, m8, 2027-01-15, 0d
 ```
 
 ---
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine - but date them._
-
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned |
+| 5 Dec 2026 | Questionnaire (Microsoft Forms, 13 questions) shared with 4 customer service and help desk employees | Waiting for answers (I2–I5) |
+| 8 Dec 2026 | Interview guide made; dozens of organisations contacted with Murat; first written response (I1) from our university service desk analysed | Interviews are being scheduled |
