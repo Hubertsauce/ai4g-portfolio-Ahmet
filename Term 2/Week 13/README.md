@@ -41,7 +41,8 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 
 _To fill in myself, in my own words. Questions to help me:_
 - _What did I learn about finding people for research?_
--There could be many people in your surroundings that have more expereince then you know. It helps more to call people(makes it more personal, harder to say no). I learned also that I have to provide information in mails so people know exactly: what I want, wherefore and who I am.
+
+There could be many people in your surroundings that have more expereince then you know. It helps more to call people(makes it more personal, harder to say no). I learned also that I have to provide information in mails so people know exactly: what I want, wherefore and who I am.
 
 ## Next week
 
