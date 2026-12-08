@@ -6,27 +6,36 @@
 
 ## What I worked on this week
 
-_Big Project work, learning-goal work, or both._
+Learning-goal work: getting my plan approved.
+
+- **First version:** my first three goals were all linked to Live Call Guard: speech-to-text with Whisper, a bias analysis of speech recognition, and user research with call agents.
+- **Feedback from my teacher:** my goals do not all have to be linked to the group project. I then made a second version with goals that fit my own development in information security: LLM security (prompt injection), AI governance with ISO/IEC 42001, and interviews with security professionals.
+- **Mixing is allowed:** my teacher confirmed that I may combine personal goals with project goals. I replaced the third goal with the user research for Live Call Guard, so that my research work for the group also counts as a learning goal.
+- **Measurability:** for each goal I added a table *What will I learn?* that shows what I can do now, what I will be able to do at the end, and which evidence proves it. This gives my teacher a clear measuring point.
+- **Feasibility:** I limited the scope of each goal to about 8 hours per week in total, because the group project continues at the same time.
 
 ## What I produced
 
-_Files, links, screenshots. If it is in this folder, say what it is._
+- An updated learning-goal plan (final version in [`Week 11/files/`](../Week%2011/files/)).
 
 ## Learning goals
 
-_Which of your three learning goals did you move forward this week, and how?_
-
-- **Goal 1:**
-- **Goal 2:**
-- **Goal 3:**
+- **Goal 1: LLM security.** Goal redefined: test my own chatbot with 10 attacks and add 1 defence.
+- **Goal 2: ISO/IEC 42001.** New goal: summary, comparison with ISO 27001, and a starter checklist.
+- **Goal 3: User research.** Moved back to the group project: interviews with call agents.
 
 ## What was difficult
 
+Finding the balance between goals that are valuable to me as a future security professional and goals that fit the group project. It also took several rounds to make each goal concrete and measurable.
+
 ## Next week
+
+- Process the last feedback on the plan and send the final version to my teacher.
+- Start on the user research for Live Call Guard: interview guide, questionnaire and finding respondents.
 
 ---
 
 ### Checklist
-- [ ] This week's files are in this folder
-- [ ] This README is filled in
+- [x] This week's files are in this folder
+- [x] This README is filled in
 - [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
