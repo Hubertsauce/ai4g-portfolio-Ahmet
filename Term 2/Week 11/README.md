@@ -29,16 +29,22 @@ The plan contains:
 
 _To fill in myself, in my own words. Questions to help me:_
 - _What did I find out about writing a learning goal that someone else can check?_
+
 I liked it because I can realy choose what I want to learn, and can be "rewarded" for it by passing my minor, and have someone supervise my work.
+
 - _What did I notice about my own starting level when I wrote it down?_
+
 It was undetailed and without comprehensive explanation, because I didn't really take the theachers knowledge of the topic in account.
 
 ## What was difficult
 
 _To fill in myself, in my own words. Questions to help me:_
 - _Which part of the plan was hardest to write, and why?_
+
 That I have to be specific and set clear learning goals so the theacher can evaluate on checkable points and understands what purpose my goal has.
+
 - _How did I solve it?_
+
 I did a roleplay with my Claude AI where he acted like my theacher and gave me options to make my learning-goals more detailed and reviewable.
 
 ## Next week
