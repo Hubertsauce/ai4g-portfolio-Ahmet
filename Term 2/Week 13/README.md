@@ -41,13 +41,7 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 
 _To fill in myself, in my own words. Questions to help me:_
 - _What did I learn about finding people for research?_
-- _Which insight from the first response (I1) surprised me most, and why?_
-
-## What was difficult
-
-_To fill in myself, in my own words. Questions to help me:_
-- _What was hard about recruiting respondents?_
-- _What would I do differently next time?_
+There could be many people in your surroundings that have more expereince then you know. It helps more to call people(makes it more personal, harder to say no). I learned also that I have to provide information in mails so people know exactly: what I want, wherefore and who I am.
 
 ## Next week
 
@@ -70,5 +64,5 @@ The reflection sections are written by me.
 
 ### Checklist
 - [x] This week's files are in this folder
-- [ ] This README is filled in
+- [x] This README is filled in
 - [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
