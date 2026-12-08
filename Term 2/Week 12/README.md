@@ -28,13 +28,9 @@ Learning-goal work: getting my plan approved.
 
 _To fill in myself, in my own words. Questions to help me:_
 - _What did the feedback from my teacher teach me about choosing learning goals?_
+To check the deadlines and submit them on time. 
 - _Why did I choose these three goals in the end?_
-
-## What was difficult
-
-_To fill in myself, in my own words. Questions to help me:_
-- _What was hard about combining my own goals with the group project?_
-- _What did I do when the scope turned out to be too big for 8 hours a week?_
+They have the most value for my future carriëre, because AI is a fast growing topic in almost every cariëre and aspecially cybersecurity. This way I can prepare my self for the future in my field of expertise.
 
 ## Next week
 
@@ -53,5 +49,5 @@ Claude also wrote the factual parts of this README from my plan and uploaded it 
 
 ### Checklist
 - [x] This week's files are in this folder
-- [ ] This README is filled in
-- [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
+- [x] This README is filled in
+- [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
