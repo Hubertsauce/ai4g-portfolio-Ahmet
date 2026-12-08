@@ -61,7 +61,7 @@ _To fill in myself, in my own words. Questions to help me:_
 
 I used Claude:
 - to apply the changes I wrote down to my plan and to draft the e-mail to my teacher;
-- in the group project, to help set up the interview guide and keep an overview of the organisations we contacted. The questions were checked and sent out by us;
+- in the group project, to keep an overview of the organisations we contacted;
 - to write the factual parts of this README from our project notes and upload it to GitHub.
 
 The reflection sections are written by me.

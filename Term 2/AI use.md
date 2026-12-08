@@ -9,7 +9,7 @@ This page states where and how I used AI (Claude, an AI assistant by Anthropic) 
 | Learning-goal plan | Explaining the assignment, suggesting possible goals, working my chosen goals out into a plan with a Gantt chart, improving my English, making the Word document | The choice of my three goals, my starting level, the ideas in my motivation, and all decisions about content and scope |
 | Goal 1: LLM security | Explaining prompt injection concepts, giving hints (not solutions) when I was stuck, analysing my earlier prompts | All attack prompts, the results and my conclusions |
 | Goal 2: ISO/IEC 42001 | Not used yet | – |
-| Goal 3: User research | Helping to set up the interview guide and an overview of the organisations we contacted | Contacting organisations, conducting the interviews and analysing the answers |
+| Goal 3: User research | Keeping an overview of the organisations we contacted | The interview guide and questionnaire, contacting organisations, conducting the interviews and analysing the answers |
 | GitHub portfolio | Structuring my weekly READMEs and logs in Markdown, writing the factual parts (what happened, dates, files) from my notes, and uploading them to GitHub | All reflection sections (*What I learned*, *What was difficult*) |
 
 ## How I keep it my own work
