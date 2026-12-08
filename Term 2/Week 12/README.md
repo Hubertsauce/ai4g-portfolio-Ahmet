@@ -24,18 +24,34 @@ Learning-goal work: getting my plan approved.
 - **Goal 2: ISO/IEC 42001.** New goal: summary, comparison with ISO 27001, and a starter checklist.
 - **Goal 3: User research.** Moved back to the group project: interviews with call agents.
 
+## What I learned
+
+_To fill in myself, in my own words. Questions to help me:_
+- _What did the feedback from my teacher teach me about choosing learning goals?_
+- _Why did I choose these three goals in the end?_
+
 ## What was difficult
 
-Finding the balance between goals that are valuable to me as a future security professional and goals that fit the group project. It also took several rounds to make each goal concrete and measurable.
+_To fill in myself, in my own words. Questions to help me:_
+- _What was hard about combining my own goals with the group project?_
+- _What did I do when the scope turned out to be too big for 8 hours a week?_
 
 ## Next week
 
 - Process the last feedback on the plan and send the final version to my teacher.
 - Start on the user research for Live Call Guard: interview guide, questionnaire and finding respondents.
 
+## AI use
+
+I used Claude:
+- to come up with alternative goal options after my teacher's feedback. I chose LLM security, ISO/IEC 42001 and the user research;
+- to rewrite the plan, add the measurable "What will I learn?" tables based on the starting level I described, and estimate the hours.
+
+Claude also wrote the factual parts of this README from my plan and uploaded it to GitHub. The reflection sections are written by me.
+
 ---
 
 ### Checklist
 - [x] This week's files are in this folder
-- [x] This README is filled in
+- [ ] This README is filled in
 - [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward

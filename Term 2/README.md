@@ -7,6 +7,8 @@ Weeks 11-20. This is where your **Big Project** and your **three learning goals*
 | [11](Week%2011/) | [12](Week%2012/) | [13](Week%2013/) | [14](Week%2014/) | [15](Week%2015/) |
 | [16](Week%2016/) | [17](Week%2017/) | [18](Week%2018/) | [19](Week%2019/) | [20](Week%2020/) |
 
+**AI use:** see [AI use.md](AI%20use.md) for where and how I used AI in Term 2.
+
 ## How to use these folders
 
 - Add your work each week - code, notes, designs, data, screenshots.

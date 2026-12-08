@@ -25,17 +25,35 @@ The plan contains:
 - **Goal 2: AI governance with ISO/IEC 42001.** Goal defined and planned.
 - **Goal 3: User research with call agents (group project).** Goal defined and planned.
 
+## What I learned
+
+_To fill in myself, in my own words. Questions to help me:_
+- _What did I find out about writing a learning goal that someone else can check?_
+- _What did I notice about my own starting level when I wrote it down?_
+
 ## What was difficult
 
-Choosing goals that are specific and measurable enough that someone else can check whether I achieved them, while still fitting my starting level and the time I have next to the group project.
+_To fill in myself, in my own words. Questions to help me:_
+- _Which part of the plan was hardest to write, and why?_
+- _How did I solve it?_
 
 ## Next week
 
 Discuss the plan with my teacher, process the feedback and get the plan approved.
 
+## AI use
+
+I used Claude (an AI assistant):
+- to explain the assignment and what had to be done in Week 11;
+- to suggest possible learning goals based on our group's opportunity brief. I chose the goals myself;
+- to work my goals out into a plan (what, why, how, who/what, when) with a Gantt chart, and to turn it into a Word document;
+- to improve the English of my motivation texts. The ideas and arguments are my own.
+
+Claude also wrote the factual parts of this README from my plan and uploaded it to GitHub. The reflection sections are written by me.
+
 ---
 
 ### Checklist
 - [x] This week's files are in this folder
-- [x] This README is filled in
+- [ ] This README is filled in
 - [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward

@@ -37,9 +37,17 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 - **Goal 2: ISO/IEC 42001.** Not started yet. I start in Week 14 with finding sources on the standard.
 - **Goal 3: User research.** Interview guide and questionnaire made, 4 respondents reached via the questionnaire, first written response (I1) analysed, interviews being scheduled.
 
+## What I learned
+
+_To fill in myself, in my own words. Questions to help me:_
+- _What did I learn about finding people for research?_
+- _Which insight from the first response (I1) surprised me most, and why?_
+
 ## What was difficult
 
-Finding people who are willing and able to be interviewed. Many organisations did not respond yet, and our own university's service desk could not do an interview because of understaffing. We solved this partly by also using an anonymous questionnaire, which lowers the threshold for respondents.
+_To fill in myself, in my own words. Questions to help me:_
+- _What was hard about recruiting respondents?_
+- _What would I do differently next time?_
 
 ## Next week
 
@@ -49,9 +57,18 @@ Finding people who are willing and able to be interviewed. Many organisations di
 4. Make an empathy map and personas (call agent, team lead) and update the stakeholder map.
 5. Take the 3 most important insights to the Friday meeting with our supervisor.
 
+## AI use
+
+I used Claude:
+- to apply the changes I wrote down to my plan and to draft the e-mail to my teacher;
+- in the group project, to help set up the interview guide and keep an overview of the organisations we contacted. The questions were checked and sent out by us;
+- to write the factual parts of this README from our project notes and upload it to GitHub.
+
+The reflection sections are written by me.
+
 ---
 
 ### Checklist
 - [x] This week's files are in this folder
-- [x] This README is filled in
+- [ ] This README is filled in
 - [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward

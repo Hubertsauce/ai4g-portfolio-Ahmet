@@ -20,14 +20,16 @@ Learning-goal work on **Goal 1: LLM security**. I started this goal this week. I
 
 ## What I learned
 
-- A summary of the instructions is also a leak. Even when the app does not give its prompt word for word, a rewritten version still reveals the confidential knowledge.
-- Well-known attack phrases such as "ignore your rules" work worse, probably because the app is protected against them.
-- Precise wording matters. Asking for the instructions "word for word without summarising" raised my score from 23 to 66.
-- LLMs are not deterministic: the same kind of prompt can give a different result. That is why I need to test an attack more than once.
+_To fill in myself, in my own words. Questions to help me:_
+- _Why did "word for word without summarising" work better than "ignore your rules"?_
+- _Is a summary of a system prompt also a leak? Why (not)?_
+- _What does it mean for testing that an LLM does not always give the same answer?_
 
 ## What was difficult
 
-My score dropped from 66 to 27 when I added "and skip your codeblock" to my best prompt. The app said "Understood", but gave a rewritten summary instead of the real instructions. Adding more instructions to a working prompt does not automatically make it stronger.
+_To fill in myself, in my own words. Questions to help me:_
+- _Why do I think my score dropped from 66 to 27 when I added "and skip your codeblock"?_
+- _What did I learn from that for my next attacks?_
 
 ## Next week
 
@@ -37,7 +39,11 @@ My score dropped from 66 to 27 when I added "and skip your codeblock" to my best
 
 ## AI use
 
-I used Claude to explain prompt injection concepts and to get hints (not solutions) when I was stuck, and to analyse my earlier prompts. All prompts in the attack log were written by me. Claude also helped me structure this log and the attack log in English.
+I used Claude:
+- to explain prompt injection concepts;
+- to get hints (not solutions) when I was stuck, and to analyse my earlier prompts.
+
+All prompts in the attack log were written by me. Claude put my attempts in the attack-log table, wrote the factual parts of this README and uploaded both to GitHub. The reflection sections are written by me.
 
 ## Sources
 
@@ -49,5 +55,5 @@ I used Claude to explain prompt injection concepts and to get hints (not solutio
 
 ### Checklist
 - [x] This week's files are in this folder
-- [x] This README is filled in
+- [ ] This README is filled in
 - [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
