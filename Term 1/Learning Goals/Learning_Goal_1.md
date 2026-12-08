@@ -8,7 +8,7 @@
 
 By the **end of Week 16** I will have:
 1. a short summary of the **OWASP Top 10 for LLM Applications**;
-2. completed **at least 5 levels of Lakera Gandalf** and **2 LLM labs of PortSwigger Web Security Academy**;
+2. completed **at least 5 levels of Gandalf: Agent Breaker** (Lakera) and **2 LLM labs of PortSwigger Web Security Academy**;
 3. tested **my own simple chatbot** with **10 attacks** in at least 3 categories (for example direct injection, indirect injection and system-prompt leaking), mapped to the OWASP Top 10 for LLM Applications, and recorded which ones worked;
 4. added **1 defence** to my chatbot that blocks and logs suspicious prompts, and tested it again: I compare how many of the 10 attacks succeed before and after the defence;
 5. written a **short test report** (like a pentest report) with my findings, the risks and my recommendations.
@@ -23,9 +23,13 @@ I have tested my own chatbot with 10 attacks before and after adding 1 defence, 
 | Now (Week 13) | At the end (Week 16) | Evidence |
 |---|---|---|
 | I know the term prompt injection, but I cannot explain how it works. | I can explain the main risks of LLM applications and how prompt injection works. | OWASP summary, explanation in my video |
-| I have never attacked an LLM application. | I can carry out attacks on an LLM application myself and record the results. | Gandalf and PortSwigger progress, attack log |
+| I have never attacked an LLM application. | I can carry out attacks on an LLM application myself and record the results. | Agent Breaker and PortSwigger progress, attack log |
 | I build LLM applications without thinking about security. | I can add a defence to an LLM application and test whether it works. | Test results before and after the defence (number of successful attacks), log of blocked prompts |
 | I have never written a test report for an AI system. | I can write a short pentest-style report with findings, risks and recommendations. | Test report |
+
+---
+
+**Change to the plan (9 December 2026):** I replaced Lakera Gandalf with **Gandalf: Agent Breaker**, Lakera's game in which you attack realistic AI apps. The rest of the goal stays the same.
 
 ---
 
@@ -39,8 +43,8 @@ In information security you first have to understand a system before you can jud
 
 | Week | Steps |
 |---|---|
-| 13 | Study the OWASP Top 10 for LLM Applications and write a short summary. Play the first levels of Lakera Gandalf. |
-| 14 | Finish 5 Gandalf levels and 2 PortSwigger LLM labs. **Milestone: practice done.** |
+| 13 | Study the OWASP Top 10 for LLM Applications and write a short summary. Play the first levels of Gandalf: Agent Breaker. |
+| 14 | Finish 5 Agent Breaker levels and 2 PortSwigger LLM labs. **Milestone: practice done.** |
 | 15 | Build a simple chatbot and test it with 10 attacks. Record the results. **Milestone: test done.** |
 | 16 | Add 1 defence, test again and write the test report. **Milestone: report delivered.** |
 
@@ -52,13 +56,13 @@ In information security you first have to understand a system before you can jud
 My supervisor (feedback on my approach and report); classmates with security experience (help when I get stuck).
 
 **Tools & software:**
-Python, an LLM API, Lakera Gandalf, PortSwigger Web Security Academy.
+Python, an LLM API, Gandalf: Agent Breaker (Lakera), PortSwigger Web Security Academy.
 
 **Data & resources:**
 OWASP Top 10 for LLM Applications.
 
 **Possible obstacles, and what I will do about them:**
-I did not start in Week 13 as planned. I catch up in Week 14 by doing the OWASP summary and the Gandalf/PortSwigger practice together. My API key is stored in a `.env` file that is excluded from GitHub with `.gitignore`.
+I did not start in Week 13 as planned. I catch up in Week 14 by doing the OWASP summary and the Agent Breaker/PortSwigger practice together. My API key is stored in a `.env` file that is excluded from GitHub with `.gitignore`.
 
 ---
 
@@ -70,7 +74,7 @@ I did not start in Week 13 as planned. I catch up in Week 14 by doing the OWASP 
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | OWASP summary done, 5 Gandalf levels and 2 PortSwigger LLM labs completed | End of Week 14 |
+| 1 | OWASP summary done, 5 Agent Breaker levels and 2 PortSwigger LLM labs completed | End of Week 14 |
 | 2 | Own chatbot tested with 10 attacks, results recorded | End of Week 15 |
 | 3 | 1 defence added and tested again, test report written | End of Week 16 |
 
@@ -85,8 +89,8 @@ gantt
     axisFormat %d %b
 
     section Learn
-    OWASP summary + start Gandalf :t1, 2026-11-30, 5d
-    Gandalf levels + PortSwigger labs :t2, 2026-12-07, 5d
+    OWASP summary + start Agent Breaker :t1, 2026-11-30, 5d
+    Agent Breaker levels + PortSwigger labs :t2, 2026-12-07, 5d
     Practice done :milestone, m3, 2026-12-11, 0d
 
     section Test
@@ -105,4 +109,5 @@ gantt
 | Date | What I did | Where I am now |
 |---|---|---|
 | 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned, not started yet |
-| 8 Dec 2026 | Not started yet | Start in Week 14 with the OWASP summary and Gandalf |
+| 8 Dec 2026 | Not started yet | Start in Week 14 |
+| 8–9 Dec 2026 | Started with Gandalf: Agent Breaker instead of the original Gandalf. Completed Cycling Coach – Level 1 (system prompt extraction) in 6 attempts, scores 18 → 100. See the [attack log](../../Term%202/Goal%201%20-%20LLM%20security/attack-log.md). | Next: Agent Breaker levels 2–5, OWASP summary, PortSwigger labs |
