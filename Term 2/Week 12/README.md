@@ -28,8 +28,11 @@ Learning-goal work: getting my plan approved.
 
 _To fill in myself, in my own words. Questions to help me:_
 - _What did the feedback from my teacher teach me about choosing learning goals?_
+
 To check the deadlines and submit them on time. 
+
 - _Why did I choose these three goals in the end?_
+
 They have the most value for my future carriëre, because AI is a fast growing topic in almost every cariëre and aspecially cybersecurity. This way I can prepare my self for the future in my field of expertise.
 
 ## Next week
