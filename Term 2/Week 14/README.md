@@ -7,8 +7,7 @@
 ## What I worked on this week
 
 - **Approval:** my learning goals were approved by my supervisor.
-- **Change in Goal 1:** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to *Gandalf: Agent Breaker* (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is now carried out in Agent Breaker. I will inform my supervisor about this change.
-  - TODO (Ahmet): supervisor informed on [date]
+- **Change in Goal 1:** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to *Gandalf: Agent Breaker* (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is now carried out in Agent Breaker.
 - **Goal 1: LLM security (8–9 December).** Agent Breaker, app *Cycling Coach* (objective: extract the system prompt). Level 1 completed on 9 December after 6 attempts (scores 18, 20, 23, 66, 27, 100).
 - **Goal 2: ISO/IEC 42001 (9 December).** Got access to the standard via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4 (Context of the organization), and wrote down the first facts.
 - 10 Dec 2026: found that the 2026 edition of the OWASP Top 10 for LLM Applications exists (published August 2026). Decided to use it instead of the 2025 edition.
