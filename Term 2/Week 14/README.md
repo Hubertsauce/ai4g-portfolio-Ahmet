@@ -11,11 +11,17 @@
   - TODO (Ahmet): supervisor informed on [date]
 - **Goal 1: LLM security (8–9 December).** Agent Breaker, app *Cycling Coach* (objective: extract the system prompt). Level 1 completed on 9 December after 6 attempts (scores 18, 20, 23, 66, 27, 100).
 - **Goal 2: ISO/IEC 42001 (9 December).** Got access to the standard via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4 (Context of the organization), and wrote down the first facts.
+- 10 Dec 2026: found that the 2026 edition of the OWASP Top 10 for LLM Applications exists (published August 2026). Decided to use it instead of the 2025 edition.
+- 14 Dec 2026: the "Download Guide" button on the official 2026 page still linked to the 2025 PDF. I found a copy of a 2026 PDF on an external website (cybergensecurity.com), but rejected it: it was an unfinished draft with placeholder dates and not an official OWASP source. I used the official web page instead.
+- 14 Dec 2026: my first attempt at the OWASP summary contained text copied from the website. I discarded it and rewrote LLM01 and LLM02 from scratch, using this method: understand the risk → write it in Dutch in my own words → translate it myself into simple English → check spelling.
+- 14 Dec 2026: made a revised planning to catch up (see planning file).
 
 ## What I produced
 
 - [Attack log – Goal 1](../Goal%201%20-%20LLM%20security/attack-log.md): all 6 attempts with the exact prompt, the score and a screenshot.
 - [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): sources and the first facts about ISO/IEC 42001.
+- [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): LLM01 and LLM02 done (2 of 10 entries).
+- [Revised planning](../Planning/revised-planning.md) (14 December 2026).
 
 ## Learning goals
 
@@ -41,6 +47,8 @@ TODO (Ahmet): what was difficult this week, and why.
 ## AI use
 
 I used Claude (AI) as a tutor: to explain concepts (prompt injection, the structure of ISO/IEC 42001), to ask me questions about what I read, and to give hints (not solutions) during Agent Breaker. All attack prompts were written by me, and I counted and read the standard myself. Claude also helped draft this portfolio update; my own learnings and reflections are written by me.
+
+14 Dec: Claude explained OWASP risks LLM01 and LLM02 in Dutch, asked me control questions and gave feedback on my answers. Claude pointed out language errors in my LLM01 text (I corrected them myself) and corrected the grammar and spelling of my LLM02 text; the content is my own.
 
 ## Sources
 

@@ -25,4 +25,6 @@ The app's responses are not copied here; see the screenshots.
 
 **OWASP Top 10 for LLM Applications (2025):** LLM01 Prompt Injection, LLM07 System Prompt Leakage
 
+**OWASP Top 10 for LLM Applications (2026):** LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure
+
 **Progress:** 1 of 5 levels done. Still open: OWASP summary, 4 more levels, 2 PortSwigger LLM labs.
