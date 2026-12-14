@@ -106,3 +106,4 @@ gantt
 |---|---|---|
 | 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned, not started yet |
 | 8 Dec 2026 | Not started yet | Start in Week 14 with finding sources |
+| 9 Dec 2026 | Got access to ISO/IEC 42001 via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4. See the [notes](../../Term%202/Goal%202%20-%20ISO%2042001/notes.md). | Next: clauses 5–6 and the summary |

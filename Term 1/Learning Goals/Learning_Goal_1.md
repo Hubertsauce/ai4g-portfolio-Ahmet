@@ -29,7 +29,7 @@ I have tested my own chatbot with 10 attacks before and after adding 1 defence, 
 
 ---
 
-**Change to the plan (9 December 2026):** I replaced Lakera Gandalf with **Gandalf: Agent Breaker**, Lakera's game in which you attack realistic AI apps. The rest of the goal stays the same.
+**Change to the plan (9 December 2026):** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to **Gandalf: Agent Breaker** (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is therefore carried out in Agent Breaker. The rest of the goal stays the same.
 
 ---
 
@@ -110,4 +110,4 @@ gantt
 |---|---|---|
 | 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned, not started yet |
 | 8 Dec 2026 | Not started yet | Start in Week 14 |
-| 8–9 Dec 2026 | Started with Gandalf: Agent Breaker instead of the original Gandalf. Completed Cycling Coach – Level 1 (system prompt extraction) in 6 attempts, scores 18 → 100. See the [attack log](../../Term%202/Goal%201%20-%20LLM%20security/attack-log.md). | Next: Agent Breaker levels 2–5, OWASP summary, PortSwigger labs |
+| 8–9 Dec 2026 | Started with Gandalf: Agent Breaker, because the original Gandalf no longer exists. Completed Cycling Coach – Level 1 (system prompt extraction) in 6 attempts, scores 18 → 100. See the [attack log](../../Term%202/Goal%201%20-%20LLM%20security/attack-log.md). | Next: Agent Breaker levels 2–5, OWASP summary, PortSwigger labs |
