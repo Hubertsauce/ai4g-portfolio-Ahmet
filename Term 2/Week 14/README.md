@@ -34,7 +34,8 @@ TODO (Ahmet): what I learned this week, in my own words.
 
 ## What was difficult
 
-TODO (Ahmet): what was difficult this week, and why.
+- Understanding what an AI sees in a chat and how to base a prompt injection on it.
+- Understanding the OWASP documentation in English.
 
 ## Next week
 
