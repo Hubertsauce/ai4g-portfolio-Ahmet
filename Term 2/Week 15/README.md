@@ -33,7 +33,7 @@ LLM06-LLM10 summary, ISO/IEC 42001 clauses 5-10 and the summary + comparison tab
 
 ## AI use
 
-Claude (AI) acted as a tutor: it explained each OWASP risk in Dutch, asked me control questions, and gave feedback on my answers. I wrote every summary myself (Dutch first), and Claude translated my sentences into English and corrected grammar and spelling; the content and ideas are my own. For lesson 22, Claude guided me step by step and I ran all commands myself.
+Claude (AI) acted as a tutor: it explained each OWASP risk in Dutch, asked me control questions, and gave feedback on my answers. I wrote every summary myself (Dutch first) and translated it into English myself; Claude only checked my texts for language errors. The content and ideas are my own.
 
 ---
 
