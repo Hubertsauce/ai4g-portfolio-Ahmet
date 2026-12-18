@@ -9,7 +9,6 @@
 *Learning log written on 18 December 2026.*
 
 - Finished OWASP Top 10 for LLM 2026 summary for LLM01-LLM05, written in my own words (Dutch first, then translated to English).
-- Completed lesson 22 of my own cybersecurity track: set up a Kali Linux attack VM, installed Sysmon on my domain controller, ran 3 attacks (port scan, brute force, remote code execution with psexec), found them back in my Wazuh SIEM, wrote my own detection rule and an incident ticket.
 - Read ISO/IEC 42001 and made notes (see goal-2 file).
 
 ## What I produced
@@ -19,7 +18,7 @@
 
 ## What I learned
 
-TODO (Ahmet): write in my own words what I learned, referring to what I did above (for example: how prompt injection works and the difference between the OWASP risks; how a SIEM detects attacks).
+TODO (Ahmet): write in my own words what I learned, referring to what I did above (for example: how prompt injection works and the difference between the OWASP risks).
 
 ## What was difficult
 
