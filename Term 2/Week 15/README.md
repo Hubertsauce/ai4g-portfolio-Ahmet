@@ -8,12 +8,12 @@
 
 *Learning log written on 18 December 2026.*
 
-- Finished OWASP Top 10 for LLM 2026 summary for LLM01-LLM05, written in my own words (Dutch first, then translated to English).
+- Finished the complete OWASP Top 10 for LLM 2026 summary (introduction, LLM01-LLM10 and what changed since 2025), written in my own words (Dutch first, then translated to English).
 - Read ISO/IEC 42001 and made notes (see goal-2 file).
 
 ## What I produced
 
-- [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): LLM01-LLM05 (5 of 10 entries).
+- [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): complete (introduction, LLM01-LLM10 and what changed since 2025).
 - [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): reading tasks and notes on ISO/IEC 42001.
 
 ## What I learned
@@ -28,7 +28,7 @@ TODO (Ahmet): write in my own words what I learned, referring to what I did abov
 
 ## Next week
 
-LLM06-LLM10 summary, ISO/IEC 42001 clauses 5-10 and the summary + comparison table, Agent Breaker levels 2-5, PortSwigger LLM labs.
+ISO/IEC 42001 clauses 5-10 and the summary + comparison table, Agent Breaker levels 2-5, PortSwigger LLM labs.
 
 ## AI use
 
