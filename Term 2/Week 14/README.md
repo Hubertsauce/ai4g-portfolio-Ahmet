@@ -17,7 +17,7 @@
 
 ## What I produced
 
-- [Attack log – Goal 1](../Goal%201%20-%20LLM%20security/attack-log.md): all 6 attempts with the exact prompt, the score and a screenshot.
+- [Attack log – Goal 1](../Goal%201%20-%20LLM%20security/attack-log.md): level 1 of Cycling Coach, all 6 attempts with the exact prompt and the score.
 - [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): sources and the first facts about ISO/IEC 42001.
 - [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): LLM01 and LLM02 done (2 of 10 entries).
 - [Revised planning](../Planning/revised-planning.md) (14 December 2026).

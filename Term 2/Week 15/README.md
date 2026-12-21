@@ -16,6 +16,12 @@
 - [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): complete (introduction, LLM01-LLM10 and what changed since 2025).
 - [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): reading tasks and notes on ISO/IEC 42001.
 
+## Learning goals
+
+- **Goal 1: LLM security.** OWASP Top 10 for LLM 2026 summary complete (introduction, LLM01-LLM10 and what changed since 2025).
+- **Goal 2: ISO/IEC 42001.** Read ISO/IEC 42001 and made notes (reading tasks: clauses 4–10 compared with ISO 27001, Annexes A–D, clause 4).
+- **Goal 3: User research.**
+
 ## What I learned
 
 TODO (Ahmet): write in my own words what I learned, referring to what I did above (for example: how prompt injection works and the difference between the OWASP risks).
@@ -28,7 +34,9 @@ TODO (Ahmet): write in my own words what I learned, referring to what I did abov
 
 ## Next week
 
-ISO/IEC 42001 clauses 5-10 and the summary + comparison table, Agent Breaker levels 2-5, PortSwigger LLM labs.
+- ISO/IEC 42001 clauses 5-10 and the summary + comparison table.
+- Agent Breaker levels 2-5.
+- PortSwigger LLM labs.
 
 ## AI use
 
