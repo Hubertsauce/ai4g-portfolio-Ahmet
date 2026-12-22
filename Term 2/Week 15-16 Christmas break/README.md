@@ -30,10 +30,6 @@ TODO (Ahmet): what I learned in the Christmas break, in my own words.
 
 TODO (Ahmet): what was difficult, and why.
 
-## Next week
-
-TODO (Ahmet)
-
 ## AI use
 
 AI use (holiday week, goal 2): I used Claude as a study and language aid. Claude explained the ISO/IEC 42001 clauses and the EU AI Act, checked current legal facts, corrected my English and formatted the document. I wrote the summary, the comparison points, the checklist questions and the AI Act coupling myself; no content was written by AI.
