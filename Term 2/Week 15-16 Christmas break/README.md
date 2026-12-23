@@ -31,7 +31,7 @@ I learned more about direct and indirect prompt injections with portswigger labs
 2. How to do indirect prompt injection by manipulating reviews of article's.
 3. How to avoid basic LLM security.
 
-I learned also allot about the ISO 42001 and the similarities / coupling with the EU AI ACt and ISO 27001. You can read about my findings in the [iso-42001.md](Term 2/Goal 2 - ISO 42001/iso-42001-summary.md) I will give some small examples here:
+I learned also allot about the ISO 42001 and the similarities / coupling with the EU AI ACt and ISO 27001. You can read about my findings in the [iso-42001.md(Term 2/Goal 2 - ISO 42001/iso-42001-summary.md)] I will give some small examples here:
 1. ISO 42001 can help the organization prepare for the EU AI ACT but does not make the organization totally compliand.
 2. The structure of ISO 42001 and ISO 27001 are mostly similair, but they bost have different focus and the ISO 42001 has a few extra clause's.
 
