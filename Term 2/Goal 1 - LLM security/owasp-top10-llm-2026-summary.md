@@ -1,7 +1,5 @@
 # OWASP Top 10 for LLM Applications 2026 – Summary
 
-*Summary in my own words*
-
 Ahmet Ünlü
 
 Source: OWASP GenAI Security Project (2026). OWASP Top 10 for LLM Applications 2026 (Version 2026, 4 August 2026). genai.owasp.org/top-10-for-llm-applications-2026/. Accessed 14 December 2026. The official PDF could not be downloaded yet; I used the official web page and saved it as a PDF on 14 December 2026.
