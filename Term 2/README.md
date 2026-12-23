@@ -1,6 +1,6 @@
 # Term 2
 
-Weeks 11-20. This is where your **Big Project** and your **three learning goals** get built out.
+Weeks 11-20. This is where your **Group Project** and your **three learning goals** get built out.
 
 | Week | Week | Week | Week | Week |
 |---|---|---|---|---|
