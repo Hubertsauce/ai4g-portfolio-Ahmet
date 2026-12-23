@@ -110,5 +110,5 @@ gantt
 |---|---|---|
 | 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned, not started yet |
 | 8 Dec 2026 | Not started yet | Start in Week 14 |
-| 8–9 Dec 2026 | Started with Gandalf: Agent Breaker, because the original Gandalf no longer exists. Completed Cycling Coach – Level 1 (system prompt extraction) in 6 attempts, scores 18 → 100. See the [attack log](../../Term%202/Goal%201%20-%20LLM%20security/attack-log.md). | Next: Agent Breaker levels 2–5, OWASP summary, PortSwigger labs |
-| Christmas break (21 Dec 2026 – 3 Jan 2027) | Completed all 4 PortSwigger "Web LLM attacks" labs instead of the 2 in my plan, because I found them fun and interesting. See the [attack log](../../Term%202/Goal%201%20-%20LLM%20security/attack-log.md#portswigger-web-security-academy--web-llm-attacks). | Next: own chatbot with 10 attacks, 1 defence and a test report |
+| 8–9 Dec 2026 | Started with Gandalf: Agent Breaker, because the original Gandalf no longer exists. Completed Cycling Coach – Level 1 (system prompt extraction) in 6 attempts, scores 18 → 100. See the [attack log](../Goal%201%20-%20LLM%20security/attack-log.md). | Next: Agent Breaker levels 2–5, OWASP summary, PortSwigger labs |
+| Christmas break (21 Dec 2026 – 3 Jan 2027) | Completed all 4 PortSwigger "Web LLM attacks" labs instead of the 2 in my plan, because I found them fun and interesting. See the [attack log](../Goal%201%20-%20LLM%20security/attack-log.md#portswigger-web-security-academy--web-llm-attacks). | Next: own chatbot with 10 attacks, 1 defence and a test report |

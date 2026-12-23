@@ -19,7 +19,7 @@ Weeks 1-10 of the minor. This is what you submit at the end of Term 1.
 > class.** You will not know them in advance - that is the point. Write them into that week's
 > `README.md` once you hear them.
 
-Plus: [Learning Goals](Learning%20Goals/) - your three individual learning goals for Term 2.
+Plus: my three individual learning goals for Term 2 are in [Term 2/Learning Goals](../Term%202/Learning%20Goals/).
 
 > **Deadlines:** the portfolio is submitted at the **start of Week 8**. There is a resit option - submit by the **end of Week 10**.
 
@@ -30,4 +30,4 @@ Plus: [Learning Goals](Learning%20Goals/) - your three individual learning goals
 | Proof of mandatory homework and assignments | `Week N/homework/` |
 | Proof of at least one live presentation | `Week N/presentation/` |
 | Hackathon prototype code + that week's slides | `Week N/hackathon/` |
-| Three individual learning goals for Term 2 | `Learning Goals/` |
+| Three individual learning goals for Term 2 | `../Term 2/Learning Goals/` |

@@ -66,4 +66,4 @@ The reflection sections are written by me.
 ### Checklist
 - [x] This week's files are in this folder
 - [x] This README is filled in
-- [x] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
+- [x] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward

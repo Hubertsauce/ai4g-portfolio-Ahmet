@@ -29,4 +29,4 @@ _Which of your three learning goals did you move forward this week, and how?_
 ### Checklist
 - [ ] This week's files are in this folder
 - [ ] This README is filled in
-- [ ] I updated the progress log in `Term 1/Learning Goals/` if I moved a goal forward
+- [ ] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward

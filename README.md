@@ -34,9 +34,9 @@ Term 1/
 |   |-- homework/              <- your workshop + homework files
 |   |-- hackathon/             <- the code of that week's hackathon prototype
 |   +-- presentation/          <- slides + demo proof (the week you present)
-+-- Learning Goals/            <- your three learning goals for Term 2
 
 Term 2/
+|-- Learning Goals/            <- my three learning goals for Term 2
 +-- Week 11/  ...  Week 20/    <- Big Project + learning-goal work
 ```
 
@@ -62,7 +62,7 @@ The **code** for each prototype you built for each Friday hackathon. Include the
 
 ### 4. Three individual learning goals for Term 2
 Three concrete goals you will work on in the next term, each with a written plan.
--> `Term 1/Learning Goals/`
+-> `Term 2/Learning Goals/`
 
 See [PORTFOLIO_CHECKLIST.md](PORTFOLIO_CHECKLIST.md) for a tick-box version of this list.
 
@@ -80,7 +80,7 @@ For each of your three learning goals, write a short plan that answers:
 
 Choose goals that connect to the minor and to your Big Project direction in Term 2, but make sure they are of value to you specifically. Pick goals that you wanted to learn about during this minor but are not provided by us. **Be specific** - vague goals are hard to assess and harder to achieve.
 
-Templates and a Gantt-chart guide are waiting for you in [`Term 1/Learning Goals/`](Term%201/Learning%20Goals/).
+My three learning goals are in [`Term 2/Learning Goals/`](Term%202/Learning%20Goals/).
 
 ---
 
