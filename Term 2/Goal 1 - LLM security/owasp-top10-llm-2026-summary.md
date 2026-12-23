@@ -2,7 +2,7 @@
 
 Ahmet Ünlü
 
-Source: OWASP GenAI Security Project (2026). OWASP Top 10 for LLM Applications 2026 (Version 2026, 4 August 2026). genai.owasp.org/top-10-for-llm-applications-2026/. Accessed 14 December 2026.
+Source: OWASP GenAI Security Project (2026). OWASP Top 10 for LLM Applications 2026 (Version 2026, 4 August 2026). genai.owasp.org/top-10-for-llm-applications-2026/.
 
 Progress: 10 of 10 entries done (LLM01-LLM10), including the introduction and what changed since 2025.
 
