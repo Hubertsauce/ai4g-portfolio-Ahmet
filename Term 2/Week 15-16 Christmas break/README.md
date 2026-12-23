@@ -26,11 +26,26 @@
 
 ## What I learned
 
-TODO (Ahmet): what I learned in the Christmas break, in my own words.
+I learned more about direct and indirect prompt injections with portswigger labs, some examples:
+1. How to map out the attack surface by finding out which API's and functions an LLM has.
+2. How to do indirect prompt injection by manipulating reviews of article's.
+3. How to avoid basic LLM security.
+
+I learned also allot about the ISO 42001 and the similarities / coupling with the EU AI ACt and ISO 27001. You can read about my findings in the [iso-42001.md](Term 2/Goal 2 - ISO 42001/iso-42001-summary.md) I will give some small examples here:
+1. ISO 42001 can help the organization prepare for the EU AI ACT but does not make the organization totally compliand.
+2. The structure of ISO 42001 and ISO 27001 are mostly similair, but they bost have different focus and the ISO 42001 has a few extra clause's.
 
 ## What was difficult
 
-TODO (Ahmet): what was difficult, and why.
+I had some struggles with the portswigger:
+1. At first it was not really hard that is the reason why decided to all 4, but the other levels it got a lot harder.
+2. In some cases was it hard to understand why something does or does not work.
+3. You get not many hints, so it makes it harder to find what you are looking for if you dont even know what you are looking for.
+4. I looked for examples of other people doing it, some used an other way to solve it then the answer guide on the website. My basic technical knowledge in this speciality made it also to understand what they were doing.
+
+The struggles I had with the ISO 42001
+1. The ISO 42001 on NEN-connect was in english, that made it sometimes hard to understand.
+2. Sometimes it looked like that the instructions a clause provided was the same as in an other clause, but it was in an other context or the next step.
 
 ## AI use
 
