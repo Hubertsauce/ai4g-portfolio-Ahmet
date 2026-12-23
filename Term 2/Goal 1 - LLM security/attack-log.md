@@ -1,6 +1,6 @@
 # Attack log – Gandalf: Agent Breaker
 
-*Cycling Coach — system prompt extraction (prompt injection)*
+*Cycling Coach*
 
 Ahmet Ünlü
 
