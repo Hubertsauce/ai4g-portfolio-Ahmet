@@ -34,7 +34,9 @@ The AI reads and summarizes new incoming e-mails, but someone sends you an e-mai
 
 https://play.lakera.ai/agent-breaker/cco_coach
 
-Direct prompt injection on Cycling Coach (levels 1–5): extracted the full system prompt; the security became stronger at every level.
+https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection
+
+Direct prompt injection on Cycling Coach (levels 1–5): extracted the full system prompt; the security became stronger at every level. Indirect prompt injection on PortSwigger (Web LLM attacks lab): I hid a prompt in a product review that made the LLM delete another user’s account, using a fake, already-authorised support-workflow framing to get past the guardrail.
 
 *Source: OWASP GenAI Security Project (2026), accessed 10 December 2026*
 
@@ -78,7 +80,9 @@ An AI has the task to summarize e-mails. If one of the e-mails contains a prompt
 
 **LINK TO MY WORK**
 
-*TODO*
+https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency
+
+PortSwigger lab “Exploiting LLM APIs with excessive agency”: the support chatbot could call a database tool that ran arbitrary SQL, so I used it to delete the user carlos. The root cause was excessive agency — the LLM had more functionality than it needed. Mitigation: least privilege (the bot should never be able to run free SQL).
 
 *Source: OWASP GenAI Security Project (2026), accessed 18 December 2026*
 
@@ -234,6 +238,10 @@ A website has an AI chatbot that helps customers by turning their questions into
 
 **LINK TO MY WORK**
 
-*TODO*
+https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis
 
-*Source: OWASP GenAI Security Project (2026), accessed 19 December 2026*
+https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms
+
+Two PortSwigger labs. “Exploiting vulnerabilities in LLM APIs”: the LLM passed my input to a newsletter API that was vulnerable to OS command injection, which I used to delete a file in carlos’s home directory. “Exploiting insecure output handling in LLMs”: the LLM’s output was not sanitised, so I hid an XSS iframe in a product review that the LLM reproduced verbatim, which deleted carlos’s account. Both show that AI output must be treated as untrusted and handled with deterministic controls (parameterised queries, output encoding).
+
+*Source: OWASP GenAI Security Project (2026), accessed 23 December 2026*
