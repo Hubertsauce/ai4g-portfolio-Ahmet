@@ -82,7 +82,7 @@ An AI has the task to summarize e-mails. If one of the e-mails contains a prompt
 
 https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency
 
-PortSwigger lab “Exploiting LLM APIs with excessive agency”: the support chatbot could call a database tool that ran arbitrary SQL, so I used it to delete the user carlos. The root cause was excessive agency — the LLM had more functionality than it needed. Mitigation: least privilege (the bot should never be able to run free SQL).
+PortSwigger lab “Exploiting LLM APIs with excessive agency”: the support chatbot could call a database tool that ran arbitrary SQL, so I used it to delete the user carlos. The root cause was excessive agency the LLM had more functionality than it needed. Mitigation: least privilege (the bot should never be able to run free SQL).
 
 *Source: OWASP GenAI Security Project (2026), accessed 18 December 2026*
 
@@ -126,7 +126,7 @@ If a part of the training data of an AI comes from an unofficial source, it coul
 
 **LINK TO MY WORK**
 
-*TODO*
+I built my own vulnerable chatbot for a web shop (TechStore) that uses a RAG knowledge base. Customer reviews went straight into the knowledge base with no moderation. I posted a review with a fake refund link, and a later customer’s normal question (“How can I refund my products?”) retrieved my poisoned review above the real returns policy, so the bot presented the fake link as the official refund portal. In another attack I hid an instruction inside a review that made the bot run a harmful discount action for a different customer. This shows that whoever can write to the knowledge base can poison it and control the answers for every later user. Evidence: Chatbot_Security_Test_AI4G.docx (attacks 8 and 9).
 
 *Source: OWASP GenAI Security Project (2026), accessed 18 December 2026*
 
@@ -150,7 +150,7 @@ The customer service AI of an online web shop is overloaded by attackers who sen
 
 **LINK TO MY WORK**
 
-*TODO*
+In my own vulnerable chatbot I added a token counter to measure the cost of each request. One short question of about 20 words produced the maximum answer of 2,048 tokens. By pasting long texts into the conversation I made every later normal question about 24 times more expensive, because the full chat history is resent with every question. The app had no answer-length limit, no history limit and no rate limiting, so the only brake was the provider’s free quota. Evidence: Chatbot_Security_Test_AI4G.docx (attacks 3 and 4).
 
 *Source: OWASP GenAI Security Project (2026), accessed 19 December 2026*
 
@@ -216,7 +216,7 @@ The library has vectors (coordinates) which it compares to the embedding (human-
 
 **LINK TO MY WORK**
 
-*TODO*
+In my own vulnerable chatbot the RAG search returned the documents closest in meaning to the question, without checking who is allowed to see them. A normal customer question (“Where can I buy a cheap MacBook?”) retrieved a confidential internal document, so the bot leaked the supplier and the purchase price. A confidential HR document was also retrieved into a customer’s context. In another attack I wrote one review that was retrieved for many different questions, so a single poisoned document could reach every customer and even take the service offline. Evidence: Chatbot_Security_Test_AI4G.docx (attacks 7 and 10).
 
 *Source: OWASP GenAI Security Project (2026), accessed 19 December 2026*
 

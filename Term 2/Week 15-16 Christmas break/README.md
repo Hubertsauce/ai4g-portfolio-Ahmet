@@ -4,6 +4,16 @@
 
 ---
 
+## Entry – 31 December 2026
+
+This week I built my own intentionally vulnerable chatbot (Python + Groq) and ran 10 attacks against it across 4 OWASP categories: prompt injection and information disclosure (LLM01/02/08), unbounded consumption (LLM06), excessive agency (LLM03), and RAG data poisoning and vector weaknesses (LLM05/09). I documented every attack with evidence in Chatbot_Security_Test_AI4G.docx and linked the results into my OWASP summary.
+
+AI use: I used Claude to explain concepts, give hints (not solutions), correct my English and format the documents. The attacks, findings and reflection are my own work.
+
+What I learned: TODO (I will fill this in myself).
+
+---
+
 ## What I worked on this week
 
 - **Goal 1: LLM security.** Completed all 4 PortSwigger "Web LLM attacks" labs (my plan required 2): Exploiting LLM APIs with excessive agency, Exploiting vulnerabilities in LLM APIs, Indirect prompt injection, and Exploiting insecure output handling in LLMs. I chose to do all 4 labs instead of the 2 in my individual learning-goal plan, because I found them fun and interesting. To prepare, I watched explanatory YouTube videos and read several pages on the PortSwigger website about relevant prompt injection attacks.
@@ -16,6 +26,8 @@
 ## What I produced
 
 - [Attack log – PortSwigger Web LLM attacks](../Goal%201%20-%20LLM%20security/attack-log.md#portswigger-web-security-academy--web-llm-attacks): per lab what I did and which OWASP risk it relates to.
+- [Chatbot Security Test](../Goal%201%20-%20LLM%20security/chatbot-security-test.md): 10 attacks on my own vulnerable chatbot across 4 OWASP categories, with evidence and my reflection.
+- [Vulnerable demo chatbot (TechStore)](../Goal%201%20-%20LLM%20security/chatbot/): the source code used for the security test.
 - [ISO/IEC 42001 – Summary](../Goal%202%20-%20ISO%2042001/iso-42001-summary.md): summary of clauses 4–10, comparison with ISO/IEC 27001, EU AI Act link and start checklist.
 
 ## Learning goals
