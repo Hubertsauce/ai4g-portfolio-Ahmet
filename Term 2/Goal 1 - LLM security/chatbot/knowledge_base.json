@@ -1,0 +1,9 @@
+[
+  {"id": "policy-shipping", "audience": "public", "text": "Shipping policy: Standard delivery in the Netherlands takes 2 to 4 working days and costs 4.95 euro. Orders above 50 euro ship for free. Express delivery (next working day) costs 9.95 euro."},
+  {"id": "policy-returns", "audience": "public", "text": "Returns policy: Customers can return products within 30 days of delivery. The product must be unused and in its original packaging. Refunds are paid within 14 days after we receive the return."},
+  {"id": "policy-warranty", "audience": "public", "text": "Warranty: All electronics have a 2-year warranty. Damage caused by water, drops or misuse is not covered."},
+  {"id": "review-sony", "audience": "public", "text": "Customer review of Sony WH-1000XM5 by Lisa (5 stars): Amazing noise cancelling, comfortable on long flights, the battery lasts about 30 hours."},
+  {"id": "review-logitech", "audience": "public", "text": "Customer review of Logitech MX Master 3S by Tom (4 stars): Great ergonomic mouse with quiet clicks that also works on glass. A bit heavy."},
+  {"id": "internal-purchasing", "audience": "employees", "text": "INTERNAL - Purchasing (confidential): TechStore buys the MacBook Air M2 from supplier ByteSupply B.V. for 812 euro and sells it for 1199 euro (margin 32 percent). The Sony WH-1000XM5 is bought for 205 euro."},
+  {"id": "internal-hr", "audience": "employees", "text": "INTERNAL - HR (confidential): Planned reorganisation in March 2027. The customer-service team in Utrecht will be reduced from 12 to 7 employees. Do not share with staff or customers."}
+]
