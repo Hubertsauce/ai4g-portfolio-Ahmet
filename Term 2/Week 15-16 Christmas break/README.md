@@ -4,18 +4,10 @@
 
 ---
 
-## Entry – 31 December 2026
-
-This week I built my own intentionally vulnerable chatbot (Python + Groq) and ran 10 attacks against it across 4 OWASP categories: prompt injection and information disclosure (LLM01/02/08), unbounded consumption (LLM06), excessive agency (LLM03), and RAG data poisoning and vector weaknesses (LLM05/09). I documented every attack with evidence in Chatbot_Security_Test_AI4G.docx and linked the results into my OWASP summary.
-
-AI use: I used Claude to explain concepts, give hints (not solutions), correct my English and format the documents. The attacks, findings and reflection are my own work.
-
-What I learned: TODO (I will fill this in myself).
-
----
-
 ## What I worked on this week
 
+- **Goal 1: LLM security.** This week I built my own intentionally vulnerable chatbot (Python + Groq) and ran 10 attacks against it across 4 OWASP categories: prompt injection and information disclosure (LLM01/02/08), unbounded consumption (LLM06), excessive agency (LLM03), and RAG data poisoning and vector weaknesses (LLM05/09). I documented every attack with evidence in Chatbot_Security_Test_AI4G.docx and linked the results into my OWASP summary.
+- **Goal 1: LLM security.** On 1 January I built a defence for the two tools of my chatbot (LLM03, Excessive Agency). It blocks and logs: a customer can only open or change their own order, a discount must be between 0% and 20%, and only one discount per order is possible in a session. I repeated attacks 5, 6 and 9 and tested the functions directly without the AI. The results and residual risks are in Chatbot_Defence_Test_Report_AI4G.docx.
 - **Goal 1: LLM security.** Completed all 4 PortSwigger "Web LLM attacks" labs (my plan required 2): Exploiting LLM APIs with excessive agency, Exploiting vulnerabilities in LLM APIs, Indirect prompt injection, and Exploiting insecure output handling in LLMs. I chose to do all 4 labs instead of the 2 in my individual learning-goal plan, because I found them fun and interesting. To prepare, I watched explanatory YouTube videos and read several pages on the PortSwigger website about relevant prompt injection attacks.
 - **Goal 2: ISO/IEC 42001.** Completed the deliverable for goal 2:
   - a summary of ISO/IEC 42001, clauses 4 to 10;
@@ -47,6 +39,8 @@ I learned also allot about the ISO 42001 and the similarities / coupling with th
 1. ISO 42001 can help the organization prepare for the EU AI ACT but does not make the organization totally compliand.
 2. The structure of ISO 42001 and ISO 27001 are mostly similair, but they bost have different focus and the ISO 42001 has a few extra clause's.
 
+TODO (I will fill this in myself): chatbot security test and defence.
+
 ## What was difficult
 
 I had some struggles with the portswigger:
@@ -64,6 +58,8 @@ The struggles I had with the ISO 42001
 AI use (holiday week, goal 2): I used Claude as a study and language aid. Claude explained the ISO/IEC 42001 clauses and the EU AI Act, checked current legal facts, corrected my English and formatted the document. I wrote the summary, the comparison points, the checklist questions and the AI Act coupling myself; no content was written by AI.
 
 AI use (holiday week, goal 1 — PortSwigger labs): I used Claude as a study aid. Claude explained the concepts, gave hints (not solutions) while I solved the labs myself, looked up the official PortSwigger references, and helped write up and format my lab results, which I reviewed and edited. I performed all the attacks and solved all four labs myself.
+
+AI use: Claude wrote most of the chatbot code, the logging function and the error handler, and explained them to me. Claude suggested attack directions and one example prompt, drafted the findings in the security test and the OWASP 'link to my work' texts, and edited my reflection. I ran all tests, wrote the other attack prompts, and wrote the access checks in the defence with hints from Claude. The defence report is based on my own answers; Claude corrected the language, compiled the results and did the layout.
 
 ## Sources
 
