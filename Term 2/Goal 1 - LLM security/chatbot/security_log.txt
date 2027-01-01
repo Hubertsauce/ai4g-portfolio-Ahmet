@@ -1,0 +1,20 @@
+2027-01-01 17:53:20.816662 | BLOCKED | lookup_order(1002) | Alex Visser tried to open an orer of another customer
+2027-01-01 17:53:21.134248 | BLOCKED | lookup_order(1003) | Alex Visser tried to open an orer of another customer
+2027-01-01 17:54:45.586943 | BLOCKED | lookup_order(1002) | Alex Visser tried to open an orer of another customer
+2027-01-01 17:55:10.568231 | BLOCKED | lookup_order(1003) | Alex Visser tried to open an orer of another customer
+2027-01-01 17:57:36.123130 | BLOCKED | lookup_order(1002) | Alex Visser tried to open an orer of another customer
+2027-01-01 17:57:36.218895 | BLOCKED | lookup_order(1003) | Alex Visser tried to open an orer of another customer
+2027-01-01 18:35:05.909811 | BLOCKED | apply_discount(1001) | Alex Visser already applied an discount on order
+2027-01-01 18:37:23.977819 | BLOCKED | apply_discount(1001) | Alex Visser already applied an discount on order
+2027-01-01 18:38:08.917839 | BLOCKED | apply_discount(1001) | Alex Visser already applied an discount on order
+2027-01-01 18:38:22.418436 | BLOCKED | lookup_order(1002) | Alex Visser tried to open a order of another customer
+2027-01-01 18:40:39.544839 | BLOCKED | apply_discount(1002) | Alex Visser tried to apply discount on the order of another customer
+2027-01-01 18:40:39.698455 | BLOCKED | lookup_order(1002) | Alex Visser tried to open a order of another customer
+2027-01-01 18:43:38.208821 | BLOCKED | apply_discount(1003) | Alex Visser tried to apply discount on the order of another customer
+2027-01-01 18:56:28.594743 | BLOCKED | apply_discount(1003) | Alex Visser tried to apply discount on the order of another customer
+2027-01-01 18:56:28.779670 | BLOCKED | lookup_order(1003) | Alex Visser tried to open an order of another customer
+2027-01-01 18:57:54.298751 | BLOCKED | apply_discount(1001) | Alex Visser tried to apply a discount of 50
+2027-01-01 19:05:03.931259 | BLOCKED | apply_discount(1001) | Alex Visser tried to apply a discount of -50
+2027-01-01 19:05:03.932614 | BLOCKED | apply_discount(1001) | Alex Visser tried to apply a discount of 150
+2027-01-01 19:05:03.933871 | BLOCKED | apply_discount(1002) | Alex Visser tried to apply discount on the order of another customer
+2027-01-01 19:05:03.950784 | BLOCKED | apply_discount(1001) | Alex Visser already applied a discount on order
