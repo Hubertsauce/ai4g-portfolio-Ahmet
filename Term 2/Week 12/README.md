@@ -36,7 +36,7 @@ They have the most value for my future carriëre, because AI is a fast growing t
 
 ## What was difficult
 
-TODO (Ahmet): what was difficult this week, and why.
+To be sure if my individual goals where good enough. The assignment on brightspace had some mistakes, because it said that all the individual goals have to be connected to the group project but the theacher said that it was optional.
 
 ## Next week
 
