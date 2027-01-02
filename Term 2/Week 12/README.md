@@ -26,14 +26,17 @@ Learning-goal work: getting my plan approved.
 
 ## What I learned
 
-_To fill in myself, in my own words. Questions to help me:_
-- _What did the feedback from my teacher teach me about choosing learning goals?_
+**What did the feedback from my teacher teach me about choosing learning goals?**
 
 To check the deadlines and submit them on time. 
 
-- _Why did I choose these three goals in the end?_
+**Why did I choose these three goals in the end?**
 
 They have the most value for my future carriëre, because AI is a fast growing topic in almost every cariëre and aspecially cybersecurity. This way I can prepare my self for the future in my field of expertise.
+
+## What was difficult
+
+TODO (Ahmet): what was difficult this week, and why.
 
 ## Next week
 
@@ -42,11 +45,7 @@ They have the most value for my future carriëre, because AI is a fast growing t
 
 ## AI use
 
-I used Claude:
-- to come up with alternative goal options after my teacher's feedback. I chose LLM security, ISO/IEC 42001 and the user research;
-- to rewrite the plan, add the measurable "What will I learn?" tables based on the starting level I described, and estimate the hours.
-
-Claude also wrote the factual parts of this README from my plan and uploaded it to GitHub. The reflection sections are written by me.
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ---
 

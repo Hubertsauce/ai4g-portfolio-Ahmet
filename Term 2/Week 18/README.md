@@ -1,6 +1,6 @@
 # Term 2 - Week 18
 
-**Dates:**
+**Dates:** 18 – 24 January 2027
 
 ---
 
@@ -23,6 +23,10 @@ _Which of your three learning goals did you move forward this week, and how?_
 ## What was difficult
 
 ## Next week
+
+## AI use
+
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ---
 

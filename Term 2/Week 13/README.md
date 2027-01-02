@@ -39,10 +39,13 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 
 ## What I learned
 
-_To fill in myself, in my own words. Questions to help me:_
-- _What did I learn about finding people for research?_
+**What did I learn about finding people for research?**
 
 There could be many people in your surroundings that have more expereince then you know. It helps more to call people(makes it more personal, harder to say no). I learned also that I have to provide information in mails so people know exactly: what I want, wherefore and who I am.
+
+## What was difficult
+
+TODO (Ahmet): what was difficult this week, and why.
 
 ## Next week
 
@@ -54,12 +57,7 @@ There could be many people in your surroundings that have more expereince then y
 
 ## AI use
 
-I used Claude:
-- to apply the changes I wrote down to my plan and to draft the e-mail to my teacher;
-- in the group project, to keep an overview of the organisations we contacted;
-- to write the factual parts of this README from our project notes and upload it to GitHub.
-
-The reflection sections are written by me.
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ---
 

@@ -1,19 +1,33 @@
 # AI use – Term 2
 
-This page states where and how I used AI (Claude, an AI assistant by Anthropic) in my Term 2 portfolio. Each week's README also has its own **AI use** section.
+I used Claude AI. This page states per learning goal how I used AI to achieve my learning goals.
 
-## What I used Claude for
+## Learning-goal plan (Weeks 11–13)
 
-| Part | How I used Claude | What is my own work |
+TODO (Ahmet)
+
+## Goal 1: LLM security
+
+| Part | Claude | Me |
 |---|---|---|
-| Learning-goal plan | Explaining the assignment, suggesting possible goals, working my chosen goals out into a plan with a Gantt chart, improving my English, making the Word document | The choice of my three goals, my starting level, the ideas in my motivation, and all decisions about content and scope |
-| Goal 1: LLM security | Explaining prompt injection concepts, giving hints (not solutions) when I was stuck, analysing my earlier prompts | All attack prompts, the results and my conclusions |
-| Goal 2: ISO/IEC 42001 | Not used yet | – |
-| Goal 3: User research | Keeping an overview of the organisations we contacted | The interview guide and questionnaire, contacting organisations, conducting the interviews and analysing the answers |
-| GitHub portfolio | Structuring my weekly READMEs and logs in Markdown, writing the factual parts (what happened, dates, files) from my notes, and uploading them to GitHub | All reflection sections (*What I learned*, *What was difficult*) |
+| OWASP summary | Explained the risks in Dutch, asked me control questions, gave feedback, corrected my English | Wrote the summaries, in Dutch first, and translated them into English |
+| Agent Breaker | Explained concepts, gave hints where I struggled, analysed my earlier prompts and formatted the log | Wrote all prompts, did all attacks and recorded the scores |
+| PortSwigger labs | Explained concepts, gave hints where I struggled, and corrected the language in my results | Solved all four labs, and reviewed and wrote down my results with an explanation |
+| Chatbot and security test | Helped by writing the chatbot code, reviewed my attacks, gave directions or examples when I struggled, made a layout in which I could write my results and gave feedback on what I wrote | I ran all the tests, came up with possible attacks, noted the results, mainly tried to write code, put everything in the format and processed the feedback |
+| Defence and report | Gave hints and tips on what could be defended, helped with coding, corrected the language in the report, made the layout and gave feedback | Wrote the access checks, ran the tests, wrote the report and processed the feedback |
 
-## How I keep it my own work
+## Goal 2: ISO/IEC 42001
 
-- I write the reflections myself, in my own words.
-- I make sure I can explain everything in my portfolio without help.
-- Commits that Claude made are marked with `Co-Authored-By: Claude` in the commit history.
+**Claude:** explained the clauses and the EU AI Act, checked current legal facts, corrected my English and did the layout of the document.
+
+**Me:** I read the official standard and wrote the summary, the comparison points, the checklist questions and the link to the EU AI Act.
+
+## Goal 3: User research
+
+**Claude:** kept an overview of the organisations we contacted.
+
+TODO (Ahmet): complete this when the goal is finished.
+
+## GitHub portfolio
+
+TODO (Ahmet)

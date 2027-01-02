@@ -19,12 +19,13 @@
 
 - [Attack log – PortSwigger Web LLM attacks](../Goal%201%20-%20LLM%20security/attack-log.md#portswigger-web-security-academy--web-llm-attacks): per lab what I did and which OWASP risk it relates to.
 - [Chatbot Security Test](../Goal%201%20-%20LLM%20security/chatbot-security-test.md): 10 attacks on my own vulnerable chatbot across 4 OWASP categories, with evidence and my reflection.
-- [Vulnerable demo chatbot (TechStore)](../Goal%201%20-%20LLM%20security/chatbot/): the source code used for the security test.
+- [Chatbot Defence Test Report](../Goal%201%20-%20LLM%20security/Chatbot_Defence_Test_Report_AI4G.docx): the defence, the results before and after, and the residual risks.
+- [Vulnerable demo chatbot (TechStore)](../Goal%201%20-%20LLM%20security/chatbot/): the source code used for the security test, and the defended version (`chatbot_defended.py`) with its test script and log.
 - [ISO/IEC 42001 – Summary](../Goal%202%20-%20ISO%2042001/iso-42001-summary.md): summary of clauses 4–10, comparison with ISO/IEC 27001, EU AI Act link and start checklist.
 
 ## Learning goals
 
-- **Goal 1: LLM security.** All 4 PortSwigger "Web LLM attacks" labs done (planned: 2; I chose to do all 4 because I found them fun and interesting).
+- **Goal 1: LLM security.** All 4 PortSwigger "Web LLM attacks" labs done (planned: 2; I chose to do all 4 because I found them fun and interesting). Own chatbot tested with 10 attacks. Defence built for the two tools; attacks 5, 6 and 9 repeated.
 - **Goal 2: ISO/IEC 42001.** Summary (clauses 4–10), comparison table with ISO/IEC 27001, EU AI Act link and start checklist (19 questions) done.
 - **Goal 3: User research.**
 
@@ -55,11 +56,7 @@ The struggles I had with the ISO 42001
 
 ## AI use
 
-AI use (holiday week, goal 2): I used Claude as a study and language aid. Claude explained the ISO/IEC 42001 clauses and the EU AI Act, checked current legal facts, corrected my English and formatted the document. I wrote the summary, the comparison points, the checklist questions and the AI Act coupling myself; no content was written by AI.
-
-AI use (holiday week, goal 1 — PortSwigger labs): I used Claude as a study aid. Claude explained the concepts, gave hints (not solutions) while I solved the labs myself, looked up the official PortSwigger references, and helped write up and format my lab results, which I reviewed and edited. I performed all the attacks and solved all four labs myself.
-
-AI use: Claude wrote most of the chatbot code, the logging function and the error handler, and explained them to me. Claude suggested attack directions and one example prompt, drafted the findings in the security test and the OWASP 'link to my work' texts, and edited my reflection. I ran all tests, wrote the other attack prompts, and wrote the access checks in the defence with hints from Claude. The defence report is based on my own answers; Claude corrected the language, compiled the results and did the layout.
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ## Sources
 

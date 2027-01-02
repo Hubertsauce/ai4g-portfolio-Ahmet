@@ -6,7 +6,7 @@
 
 ## What I worked on this week
 
-- **Approval:** my learning goals were approved by my supervisor.
+- **Approval:** my learning goals were approved by my supervisor, confirmed by e-mail on 9 December ([screenshot](files/learning-goals-approval-2026-12-09.png)).
 - **Change in Goal 1:** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to *Gandalf: Agent Breaker* (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is now carried out in Agent Breaker.
 - **Goal 1: LLM security (8–9 December).** Agent Breaker, app *Cycling Coach* (objective: extract the system prompt). Level 1 completed on 9 December after 6 attempts (scores 18, 20, 23, 66, 27, 100).
 - **Goal 2: ISO/IEC 42001 (9 December).** Got access to the standard via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4 (Context of the organization), and wrote down the first facts.
@@ -18,7 +18,7 @@
 ## What I produced
 
 - [Attack log – Goal 1](../Goal%201%20-%20LLM%20security/attack-log.md): level 1 of Cycling Coach, all 6 attempts with the exact prompt and the score.
-- [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): sources and the first facts about ISO/IEC 42001.
+- [Notes – Goal 2](https://github.com/Hubertsauce/ai4g-portfolio-Ahmet/blob/86779448bed03aefb7c70b005235aaecb8ec2f13/Term%202/Goal%202%20-%20ISO%2042001/notes.md): sources and the first facts about ISO/IEC 42001.
 - [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): LLM01 and LLM02 done (2 of 10 entries).
 - [Revised planning](../Planning/revised-planning.md) (14 December 2026).
 
@@ -46,9 +46,7 @@ TODO (Ahmet): what I learned this week, in my own words.
 
 ## AI use
 
-I used Claude (AI) as a tutor: to explain concepts (prompt injection, the structure of ISO/IEC 42001), to ask me questions about what I read, and to give hints (not solutions) during Agent Breaker. All attack prompts were written by me, and I counted and read the standard myself. Claude also helped draft this portfolio update; my own learnings and reflections are written by me.
-
-14 Dec: Claude explained OWASP risks LLM01 and LLM02 in Dutch, asked me control questions and gave feedback on my answers. Claude pointed out language errors in my LLM01 text (I corrected them myself) and corrected the grammar and spelling of my LLM02 text; the content is my own.
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ## Sources
 

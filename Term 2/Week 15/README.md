@@ -16,7 +16,7 @@
 
 - [Attack log – Goal 1](../Goal%201%20-%20LLM%20security/attack-log.md): Cycling Coach levels 2–5, every try with the prompt, the score and my findings.
 - [OWASP Top 10 for LLM Applications 2026 – Summary](../Goal%201%20-%20LLM%20security/owasp-top10-llm-2026-summary.md): complete (introduction, LLM01-LLM10 and what changed since 2025).
-- [Notes – Goal 2](../Goal%202%20-%20ISO%2042001/notes.md): reading tasks and notes on ISO/IEC 42001.
+- [Notes – Goal 2](https://github.com/Hubertsauce/ai4g-portfolio-Ahmet/blob/86779448bed03aefb7c70b005235aaecb8ec2f13/Term%202/Goal%202%20-%20ISO%2042001/notes.md): reading tasks and notes on ISO/IEC 42001.
 
 ## Learning goals
 
@@ -41,7 +41,7 @@ TODO (Ahmet): write in my own words what I learned, referring to what I did abov
 
 ## AI use
 
-AI use (week 14–15): I used Claude as a study and language aid. Claude corrected my English/grammar and helped format these documents, and gave hints and explanations during the Agent Breaker exercises. All attacks, prompts, scores, findings and content are my own work; no content was written by AI.
+See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ## Sources
 

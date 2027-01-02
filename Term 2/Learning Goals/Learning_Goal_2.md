@@ -106,4 +106,5 @@ gantt
 |---|---|---|
 | 4 Dec 2026 | Final version of my plan sent to my teacher | Goal planned, not started yet |
 | 8 Dec 2026 | Not started yet | Start in Week 14 with finding sources |
-| 9 Dec 2026 | Got access to ISO/IEC 42001 via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4. See the [notes](../Goal%202%20-%20ISO%2042001/notes.md). | Next: clauses 5–6 and the summary |
+| 9 Dec 2026 | Got access to ISO/IEC 42001 via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4. See the [notes](https://github.com/Hubertsauce/ai4g-portfolio-Ahmet/blob/86779448bed03aefb7c70b005235aaecb8ec2f13/Term%202/Goal%202%20-%20ISO%2042001/notes.md). | Next: clauses 5–6 and the summary |
+| 22 Dec 2026 | Completed the [deliverable](../Goal%202%20-%20ISO%2042001/iso-42001-summary.md): summary of clauses 4–10, comparison table with ISO/IEC 27001 (9 aspects), EU AI Act link and start checklist (19 questions). | Next: feedback from my supervisor on the checklist |
