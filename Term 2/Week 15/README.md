@@ -26,13 +26,14 @@
 
 ## What I learned
 
-TODO (Ahmet): write in my own words what I learned, referring to what I did above (for example: how prompt injection works and the difference between the OWASP risks).
+1. That some vulnerabilties are still usable after many different security update's and that security in a systemprompt is never real security.
+2. That ISO-42001 realy maps out the whole proces and every step an organization shoulds take to comply.
 
 ## What was difficult
 
-- Understanding exactly what an AI "sees" in a chat (system prompt + user input as one block), and how to use that to craft a prompt injection.
-- Understanding the OWASP documentation in English.
-- Coming up with examples from my own experience for each OWASP risk.
+1. Understanding exactly what an AI "sees" in a chat (system prompt + user input as one block), and how to use that to craft a prompt injection.
+2. Understanding the OWASP documentation in English.
+3. Coming up with examples from my own experience for each OWASP risk.
 
 ## Next week
 
