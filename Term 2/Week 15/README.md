@@ -26,8 +26,8 @@
 
 ## What I learned
 
-1. That some vulnerabilties are still usable after many different security update's and that security in a systemprompt is never real security.
-2. That ISO-42001 realy maps out the whole proces and every step an organization shoulds take to comply.
+1. Some vulnerabilities are still usable after many different security updates, and security in a system prompt is never real security.
+2. ISO 42001 really maps out the whole process and every step an organization should take to comply.
 
 ## What was difficult
 
@@ -66,5 +66,5 @@ See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ### Checklist
 - [ ] This week's files are in this folder
-- [ ] This README is filled in
-- [ ] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward
+- [x] This README is filled in
+- [x] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward

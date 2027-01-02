@@ -6,7 +6,7 @@
 
 ## What I worked on this week
 
-- **Approval:** my learning goals changes were approved by my supervisor, confirmed by e-mail on 9 December ([screenshot](files/learning-goals-approval-2026-12-09.png)).
+- **Approval:** the changes to my learning goals were approved by my supervisor, confirmed by e-mail on 9 December ([screenshot](files/learning-goals-approval-2026-12-09.png)).
 - **Change in Goal 1:** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to *Gandalf: Agent Breaker* (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is now carried out in Agent Breaker.
 - **Goal 1: LLM security (8–9 December).** Agent Breaker, app *Cycling Coach* (objective: extract the system prompt). Level 1 completed on 9 December after 6 attempts (scores 18, 20, 23, 66, 27, 100).
 - **Goal 2: ISO/IEC 42001 (9 December).** Got access to the standard via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4 (Context of the organization), and wrote down the first facts.
@@ -30,15 +30,15 @@
 
 ## What I learned
 
-1. I got a preview about how prompt injections work and what some common vulnerabilties in AI-systems are.
-2. That standards are not that hard to understand and they make it a lot easier for organizations to comply and apply it.
-3. I found out that writing texts first in dutch the translating it to English makes it a lot easier for me to write.
+1. I got a preview of how prompt injections work and what some common vulnerabilities in AI systems are.
+2. Standards are not that hard to understand, and they make it a lot easier for organizations to comply and apply them.
+3. I found out that writing texts first in Dutch and then translating them to English makes it a lot easier for me to write.
 
 ## What was difficult
 
 1. Understanding what an AI sees in a chat and how to base a prompt injection on it.
 2. Understanding the OWASP documentation in English.
-3. I couldn't download the OWASP top 10 it didn't realy make it more difficult, but it was annoying to work on the website instead of haveing it as an pdf.
+3. I couldn't download the OWASP Top 10. It didn't really make it more difficult, but it was annoying to work on the website instead of having it as a PDF.
 
 ## Next week
 
@@ -61,5 +61,5 @@ See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ### Checklist
 - [ ] This week's files are in this folder
-- [ ] This README is filled in
-- [ ] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward
+- [x] This README is filled in
+- [x] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward

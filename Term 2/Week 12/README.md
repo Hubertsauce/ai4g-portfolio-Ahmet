@@ -28,15 +28,15 @@ Learning-goal work: getting my plan approved.
 
 **What did the feedback from my teacher teach me about choosing learning goals?**
 
-To check the deadlines and submit them on time. 
+I learned that my individual learning goals don't have to be connected to the group project. I also learned to check the deadlines and submit them on time.
 
 **Why did I choose these three goals in the end?**
 
-They have the most value for my future carriëre, because AI is a fast growing topic in almost every cariëre and aspecially cybersecurity. This way I can prepare my self for the future in my field of expertise.
+They have the most value for my future career, because AI is a fast-growing topic in almost every career and especially in cybersecurity. This way I can prepare myself for the future in my field of expertise.
 
 ## What was difficult
 
-To be sure if my individual goals where good enough. The assignment on brightspace had some mistakes, because it said that all the individual goals have to be connected to the group project but the theacher said that it was optional.
+To be sure that my individual goals were good enough. The assignment on Brightspace had some mistakes, because it said that all the individual goals have to be connected to the group project, but the teacher said that it was optional.
 
 ## Next week
 

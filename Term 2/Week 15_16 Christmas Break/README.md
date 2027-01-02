@@ -31,31 +31,31 @@
 
 ## What I learned
 
-I learned more about direct and indirect prompt injections with portswigger labs, some examples:
-1. How to map out the attack surface by finding out which API's and functions an LLM has.
-2. How to do indirect prompt injection by manipulating reviews of article's.
-3. How to avoid basic LLM security.
+I learned more about direct and indirect prompt injections with the PortSwigger labs. Some examples:
+1. How to map out the attack surface by finding out which APIs and functions an LLM has.
+2. How to do indirect prompt injection by manipulating reviews of articles.
+3. How to bypass basic LLM security.
 
-I learned also allot about the ISO 42001 and the similarities / coupling with the EU AI ACt and ISO 27001. You can read about my findings in the iso-42001.md. I will give some small examples here:
-1. ISO 42001 can help the organization prepare for the EU AI ACT but does not make the organization totally compliand.
-2. The structure of ISO 42001 and ISO 27001 are mostly similair, but they bost have different focus and the ISO 42001 has a few extra clause's.
+I also learned a lot about ISO 42001 and the similarities / coupling with the EU AI Act and ISO 27001. You can read about my findings in [iso-42001-summary.md](../Goal%202%20-%20ISO%2042001/iso-42001-summary.md). I will give some small examples here:
+1. ISO 42001 can help the organization prepare for the EU AI Act, but does not make the organization fully compliant.
+2. The structures of ISO 42001 and ISO 27001 are mostly similar, but they both have a different focus, and ISO 42001 has a few extra clauses.
 
-I learned that how to setup my own chatbot. You can read all things I did in the chatbot directory under Goal 1 - LLM security
-1. I used a lot of attacks and information that I learned in the portswigger labs.
-2. That everybody can setup an AI chatbot but that securing it is the important part that most people neglect.
-3. An AI is can act unintended realy fast if it isn't trained and secured properlt.
+I learned how to set up my own chatbot. You can read everything I did in the [chatbot directory](../Goal%201%20-%20LLM%20security/chatbot/) under Goal 1 - LLM security:
+1. I used a lot of attacks and information that I learned in the PortSwigger labs.
+2. Everybody can set up an AI chatbot, but securing it is the important part that most people neglect.
+3. An AI can act in unintended ways really fast if it isn't trained and secured properly.
 
 ## What was difficult
 
-I had some struggles with the portswigger:
-1. At first it was not really hard that is the reason why decided to all 4, but the other levels it got a lot harder.
-2. In some cases was it hard to understand why something does or does not work.
-3. You get not many hints, so it makes it harder to find what you are looking for if you dont even know what you are looking for.
-4. I looked for examples of other people doing it, some used an other way to solve it then the answer guide on the website. My basic technical knowledge in this speciality made it also to understand what they were doing.
+I had some struggles with the PortSwigger labs:
+1. At first it was not really hard, which is the reason why I decided to do all 4, but the other levels got a lot harder.
+2. In some cases it was hard to understand why something does or does not work.
+3. You don't get many hints, so it is harder to find what you are looking for if you don't even know what you are looking for.
+4. I looked for examples of other people doing it; some used another way to solve it than the answer guide on the website. My basic technical knowledge in this speciality also made it hard to understand what they were doing.
 
-The struggles I had with the ISO 42001
-1. The ISO 42001 on NEN-connect was in english, that made it sometimes hard to understand.
-2. Sometimes it looked like that the instructions a clause provided was the same as in an other clause, but it was in an other context or the next step.
+The struggles I had with ISO 42001:
+1. ISO 42001 on NEN Connect was in English, which sometimes made it hard to understand.
+2. Sometimes it looked like the instructions of a clause were the same as in another clause, but they were in another context or the next step.
 
 ## AI use
 
@@ -88,5 +88,5 @@ See [AI use](../AI%20use.md) for where and how I used AI, per learning goal.
 
 ### Checklist
 - [ ] This week's files are in this folder
-- [ ] This README is filled in
-- [ ] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward
+- [x] This README is filled in
+- [x] I updated the progress log in `Term 2/Learning Goals/` if I moved a goal forward

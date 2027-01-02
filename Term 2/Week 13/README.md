@@ -41,13 +41,13 @@ Respondents are coded (I1, I2, …). No names of respondents or customers are st
 
 **What did I learn about finding people for research?**
 
-There could be many people in your surroundings that have more expereince then you know. It helps more to call people(makes it more personal, harder to say no). I learned also that I have to provide information in mails so people know exactly: what I want, wherefore and who I am.
+There could be many people in your surroundings who have more experience than you know. It helps more to call people (it makes it more personal and harder to say no). I also learned that I have to provide information in e-mails, so people know exactly what I want, what it is for and who I am.
 
 ## What was difficult
 
-That finding and planning interview's with people oustide your own circle. Many big company's have limited time and don't always want to work cooperate. 
+Finding people outside your own circle and planning interviews with them. Many big companies have limited time and don't always want to cooperate.
 
-Setting up a good pitch to get people to want to do an interview with you.
+Setting up a good pitch that makes people want to do an interview with you.
 
 ## Next week
 

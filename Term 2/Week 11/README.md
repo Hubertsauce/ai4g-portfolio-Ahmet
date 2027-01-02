@@ -29,21 +29,21 @@ The plan contains:
 
 **What did I find out about writing a learning goal that someone else can check?**
 
-I liked it because I can realy choose what I want to learn, and can be "rewarded" for it by passing my minor, and have someone supervise my work.
+I liked it because I can really choose what I want to learn, can be "rewarded" for it by passing my minor, and have someone supervise my work.
 
 **What did I notice about my own starting level when I wrote it down?**
 
-It was undetailed and without comprehensive explanation, because I didn't really take the theachers knowledge of the topic in account.
+It was not detailed and had no comprehensive explanation, because I didn't really take the teacher's knowledge of the topic into account.
 
 ## What was difficult
 
 **Which part of the plan was hardest to write, and why?**
 
-That I have to be specific and set clear learning goals so the theacher can evaluate on checkable points and understands what purpose my goal has.
+That I have to be specific and set clear learning goals, so the teacher can evaluate them on checkable points and understands what purpose my goal has.
 
 **How did I solve it?**
 
-I did a roleplay with my Claude AI where he acted like my theacher and gave me options to make my learning-goals more detailed and reviewable.
+I did a roleplay with Claude AI, in which it acted as my teacher and gave me options to make my learning goals more detailed and reviewable.
 
 ## Next week
 
