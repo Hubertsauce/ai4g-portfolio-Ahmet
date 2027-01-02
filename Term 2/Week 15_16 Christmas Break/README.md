@@ -40,7 +40,10 @@ I learned also allot about the ISO 42001 and the similarities / coupling with th
 1. ISO 42001 can help the organization prepare for the EU AI ACT but does not make the organization totally compliand.
 2. The structure of ISO 42001 and ISO 27001 are mostly similair, but they bost have different focus and the ISO 42001 has a few extra clause's.
 
-TODO (I will fill this in myself): chatbot security test and defence.
+I learned that how to setup my own chatbot. You can read all things I did in the chatbot directory under Goal 1 - LLM security
+1. I used a lot of attacks and information that I learned in the portswigger labs.
+2. That everybody can setup an AI chatbot but that securing it is the important part that most people neglect.
+3. An AI is can act unintended realy fast if it isn't trained and secured properlt.
 
 ## What was difficult
 
