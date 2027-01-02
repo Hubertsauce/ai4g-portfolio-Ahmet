@@ -5,6 +5,7 @@ I used Claude AI. This page states per learning goal how I used AI to achieve my
 ## Learning-goal plan (Weeks 11–13)
 
 **Claude:** suggested possible goals, claude helpt with setting the tables and Gantt charts, and corrected my English. I also did a roleplay in which Claude acted as my teacher.
+
 **Me:** I chose the three goals, set my starting level and made the plan. 
 
 ## Goal 1: LLM security
@@ -32,4 +33,5 @@ TODO (Ahmet): complete this when the goal is finished.
 ## GitHub portfolio
 
 **Claude:** set up the structure, set my writings and documents in github, made the outline of the portfolio report, committed and uploaded files after my approval and read the repository to correct language mistakes or give tips about possible adittions.
+
 **Me:** I wrote the contents, processed the AI’s feedback and tips.
