@@ -6,7 +6,7 @@
 
 ## What I worked on this week
 
-- **Approval:** my learning goals were approved by my supervisor, confirmed by e-mail on 9 December ([screenshot](files/learning-goals-approval-2026-12-09.png)).
+- **Approval:** my learning goals changes were approved by my supervisor, confirmed by e-mail on 9 December ([screenshot](files/learning-goals-approval-2026-12-09.png)).
 - **Change in Goal 1:** Lakera Gandalf (the original password game) no longer exists: gandalf.lakera.ai now redirects to *Gandalf: Agent Breaker* (10 mock AI apps, 5 levels each). My goal "5 levels of Lakera Gandalf" is now carried out in Agent Breaker.
 - **Goal 1: LLM security (8–9 December).** Agent Breaker, app *Cycling Coach* (objective: extract the system prompt). Level 1 completed on 9 December after 6 attempts (scores 18, 20, 23, 66, 27, 100).
 - **Goal 2: ISO/IEC 42001 (9 December).** Got access to the standard via NEN Connect (school licence). Read the table of contents, the titles of Annexes A–D and clause 4 (Context of the organization), and wrote down the first facts.
@@ -30,12 +30,15 @@
 
 ## What I learned
 
-TODO (Ahmet): what I learned this week, in my own words.
+1. I got a preview about how prompt injections work and what some common vulnerabilties in AI-systems are.
+2. That standards are not that hard to understand and they make it a lot easier for organizations to comply and apply it.
+3. I found out that writing texts first in dutch the translating it to English makes it a lot easier for me to write.
 
 ## What was difficult
 
-- Understanding what an AI sees in a chat and how to base a prompt injection on it.
-- Understanding the OWASP documentation in English.
+1. Understanding what an AI sees in a chat and how to base a prompt injection on it.
+2. Understanding the OWASP documentation in English.
+3. I couldn't download the OWASP top 10 it didn't realy make it more difficult, but it was annoying to work on the website instead of haveing it as an pdf.
 
 ## Next week
 
