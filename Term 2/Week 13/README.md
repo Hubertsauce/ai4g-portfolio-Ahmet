@@ -45,7 +45,9 @@ There could be many people in your surroundings that have more expereince then y
 
 ## What was difficult
 
-TODO (Ahmet): what was difficult this week, and why.
+That finding and planning interview's with people oustide your own circle. Many big company's have limited time and don't always want to work cooperate. 
+
+Setting up a good pitch to get people to want to do an interview with you.
 
 ## Next week
 
