@@ -28,7 +28,7 @@ I used Claude AI. This page states per learning goal how I used AI to achieve my
 
 **Claude:** kept an overview of the organisations we contacted.
 
-TODO (Ahmet): complete this when the goal is finished.
+TODO completeing this when the goal is finished.
 
 ## GitHub portfolio
 
